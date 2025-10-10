@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Press+Start+2P&family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+body {
+    background-color: #1c1c1e;
+    font-family: "Press Start 2P", system-ui;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 40px;
+
+    font-family: "VT323", monospace;
+    margin-top: 40px;
+}
+a {
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+a:visited {
+    color: blueviolet;
+}
+nav>div>a:hover {
+    background-color: white;
+    color: black;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 200px;
+
+    font-size: 50px;
+    font-family: "Press Start 2P", system-ui;
+}
+h1, h2, h3, p, ul, a {
+    color: #c2c3c7;
+}
+/* navigation */
+.nav_logo {
+    padding-left: 100px;
+    font-size: 70px;
+}
+.nav_links {
+    padding-right: 200px;
+}
+.nav_links>a {
+    gap: 200px;
+}
+.new {
+    border: 2px solid white;
+    margin-top: 5px;
+}
+footer {
+    display: flex;
+}
+.footer-link {
+    display:flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 30vw;
+}
+.example-desing-site {
+    width: 200px;
+}
